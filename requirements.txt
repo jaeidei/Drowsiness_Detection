@@ -3,3 +3,4 @@ imutils>=0.5.4
 dlib>=19.24
 scipy>=1.11.0
 numpy>=1.24.0
+picamera>=1.13  # required on Raspberry Pi (or use picamera2 if on Bullseye+)

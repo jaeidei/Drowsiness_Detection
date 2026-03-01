@@ -48,11 +48,29 @@ For more information, [see](https://www.pyimagesearch.com/2017/05/08/drowsiness-
 
 
 ### Execution 🐉
-To run the code, type `python Drowsiness_Detection.py`
+To run the code on a regular desktop or laptop, simply execute:
 
 ```
 python Drowsiness_Detection.py
 ```
+
+#### Raspberry Pi 🇵🇮
+The script also includes support for the Raspberry Pi camera module. When running on an RPi the program will automatically attempt to use the PiCamera API. You should:
+
+1. Install the camera library (`picamera` or `picamera2` depending on your OS) and make sure the camera is enabled via `raspi-config`.
+2. Install all Python dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Place the `models/shape_predictor_68_face_landmarks.dat` file alongside the script.
+4. Boot the Pi with the camera connected, then run the same command as above.
+
+> **Note:** on new Raspberry Pi OS releases the legacy `picamera` package may be replaced by `picamera2`. Adapt the imports in `Drowsiness_Detection.py` if you are using the newer library.
+
+The code will fall back to a normal USB webcam if the Pi camera modules can't be imported or no Pi hardware is detected.
+
+---
+
 
 ###### Made with ❤️ and 🦙 by Akshay Bahadur
 
