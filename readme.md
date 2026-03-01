@@ -48,11 +48,21 @@ For more information, [see](https://www.pyimagesearch.com/2017/05/08/drowsiness-
 
 
 ### Execution 🐉
-To run the code, type `python Drowsiness_Detection.py`
+The program will display a window and monitor your eyes. When drowsiness is detected it will show an on‑screen alert **and play a warning sound** (make sure you have speakers/headphones connected). A short beep file (`assets/alarm.wav`) is included; you can substitute your own sound or leave it empty to use the system bell.
+
+The alarm will start playing when drowsiness is detected and **continue looping** until your eyes reopen, at which point the sound stops automatically.
+
+> The loop/stop behaviour works best when `simpleaudio` is installed (listed in `requirements.txt`); without it the code will still attempt to play the WAV file repeatedly using `playsound`, but stopping may be slightly delayed.
+
+To run the code, type:
 
 ```
 python Drowsiness_Detection.py
 ```
+
+You can replace `assets/alarm.wav` with your own WAV file or set `ALERT_SOUND` to `None` in the script to fall back to a simple system beep.
+
+
 
 ###### Made with ❤️ and 🦙 by Akshay Bahadur
 

@@ -3,3 +3,5 @@ imutils>=0.5.4
 dlib>=19.24
 scipy>=1.11.0
 numpy>=1.24.0
+playsound>=1.3.0  # simple cross-platform playback (fall back to playsound3 if necessary)
+simpleaudio>=1.0.4  # optional, provides loop/stop control for alarms
