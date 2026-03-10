@@ -154,7 +154,7 @@ try:
             print("Error: Failed to read frame")
             break
             
-        frame = imutils.resize(frame, width=450)
+        frame = imutils.resize(frame, width=700)
         gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
         subjects = detect(gray, 0)
         
